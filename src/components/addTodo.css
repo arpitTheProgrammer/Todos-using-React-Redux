@@ -1,0 +1,17 @@
+.container-input input{
+    width: 365px;
+    height: 40px;   
+}
+
+.container-input button{
+    height: 45px;
+    width: 100px;
+    background-color: rgba(14, 255, 14, 0.692);
+    border: none;
+    transition: 0.2s ease-in-out;
+}
+
+.container-input button:hover{
+    transform: scale(1.03);
+    cursor: pointer;
+}
